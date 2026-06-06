@@ -1,0 +1,10 @@
+[project]
+name = "sspm"
+version = "0.1.0"
+description = "SaaS/IaaS security posture harness: inventory, findings, threat model, remediation"
+requires-python = ">=3.10"
+dependencies = ["requests>=2.31"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"

@@ -1,0 +1,35 @@
+# --- Secrets: never commit ---
+.suite
+.suite.*
+*.suite
+.env
+.env.*
+*.key
+*.pem
+credentials.json
+
+# --- Harness output / artifacts ---
+/out/
+/output/
+/findings/
+/reports/
+/.cache/
+*.sqlite
+*.db
+graph.json
+
+# --- Language / tooling ---
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+node_modules/
+
+# --- OS / editor ---
+.DS_Store
+*.swp
+.idea/
+.vscode/
